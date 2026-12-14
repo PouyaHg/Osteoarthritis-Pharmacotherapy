@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جزوه جامع فارماکوتراپی استئوآرتریت (OA)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-main: #fdfcf8;
+            --bg-card: #ffffff;
+            --bg-subtle: #f4f6f5;
+            --primary: #1b4d3e; /* Deep Clinical Forest Teal */
+            --primary-light: #e6f0ec;
+            --secondary: #2c6e8a; /* Medical Slate Blue */
+            --accent-amber: #b45309;
+            --accent-amber-bg: #fef3c7;
+            --accent-red: #991b1b;
+            --accent-red-bg: #fee2e2;
+            --text-dark: #1e293b;
+            --text-muted: #475569;
+            --border-color: #cbd5e1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            line-height: 1.75;
+            font-size: 15px;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+        }
+
+        /* Header */
+        .doc-header {
+            background: linear-gradient(135deg, #163d31 0%, #1f5c4a 100%);
+            color: #ffffff;
+            padding: 32px 36px;
+            border-bottom: 4px solid #0f2b22;
+        }
+
+        .doc-header .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.16);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12.5px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            letter-spacing: 0.3px;
+        }
+
+        .doc-header h1 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .doc-header p {
+            font-size: 14.5px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            background: var(--bg-subtle);
+            padding: 12px 36px;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .meta-bar span strong {
+            color: var(--primary);
+        }
+
+        /* Content Layout */
+        .content {
+            padding: 32px 36px;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            font-size: 19px;
+            font-weight: 700;
+            color: var(--primary);
+            border-right: 4px solid var(--primary);
+            padding-right: 12px;
+            margin-bottom: 16px;
+            background: var(--primary-light);
+            padding-top: 6px;
+            padding-bottom: 6px;
+            border-radius: 4px 0 0 4px;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-top: 18px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-right: 22px;
+            margin-bottom: 14px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .en-term {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 0.92em;
+            color: #334155;
+            font-weight: 500;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        /* Callout Boxes */
+        .callout {
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 16px 0;
+            border-right: 4px solid;
+            font-size: 14.2px;
+        }
+
+        .callout-voice {
+            background-color: #f0f7ff;
+            border-color: var(--secondary);
+        }
+
+        .callout-voice .callout-title {
+            color: var(--secondary);
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .callout-warn {
+            background-color: var(--accent-red-bg);
+            border-color: var(--accent-red);
+        }
+
+        .callout-warn .callout-title {
+            color: var(--accent-red);
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .callout-tip {
+            background-color: var(--accent-amber-bg);
+            border-color: var(--accent-amber);
+        }
+
+        .callout-tip .callout-title {
+            color: var(--accent-amber);
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        /* Tables */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 18px 0;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13.8px;
+            text-align: right;
+        }
+
+        thead th {
+            background-color: var(--primary);
+            color: #ffffff;
+            font-weight: 600;
+            padding: 11px 14px;
+            border-bottom: 2px solid #0f2b22;
+        }
+
+        tbody td {
+            padding: 10px 14px;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* Grid Cards */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 16px;
+            margin: 14px 0;
+        }
+
+        .card {
+            background: #fafafa;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .card h4 {
+            color: var(--primary);
+            font-size: 15px;
+            margin-bottom: 8px;
+            border-bottom: 1px dashed #cbd5e1;
+            padding-bottom: 4px;
+        }
+
+        /* Algorithm Flow */
+        .algo-step {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-right: 4px solid var(--primary);
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin-bottom: 10px;
+        }
+
+        .algo-step strong {
+            color: var(--primary);
+        }
+
+        /* Print optimization */
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+                font-size: 13px;
+            }
+            .container {
+                box-shadow: none;
+                border: none;
+                max-width: 100%;
+            }
+            .doc-header {
+                background: #1b4d3e !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            thead th {
+                background-color: #1b4d3e !important;
+                color: #ffffff !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .callout, .card, .algo-step, tr {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header class="doc-header">
+        <div class="badge">واحد دارو و درمان بیماری‌ها (Pharmacotherapy)</div>
+        <h1>خلاصه جامع و طبقه‌بندی‌شده استئوآرتریت (Osteoarthritis)</h1>
+        <p>مبتنی بر اسلایدهای درسی، نکات کلیدی ویس استاد و اصول بالینی فارماکوتراپی (DiPiro / ACR Guidelines)</p>
+    </header>
+
+    <div class="meta-bar">
+        <span><strong>موضوع:</strong> پاتوفیزیولوژی، تشخیص و فارماکوتراپی استئوآرتریت (OA)</span>
+        <span><strong>تهیه و تدوین:</strong> پویا همت قدیم</span>
+        <span><strong>نسخه:</strong> مرور سریع امتحانی و بالینی</span>
+    </div>
+
+    <div class="content">
+
+        <!-- SECTION 1 -->
+        <section>
+            <h2>۱. تعریف، اپیدمیولوژی و طبقه‌بندی استئوآرتریت</h2>
+            <p>
+                <strong>استئوآرتریت (<span class="en-term">Osteoarthritis - OA</span>)</strong> که با نام بیماری دژنراتیو مفصل (<span class="en-term">Degenerative Joint Disease</span>) نیز شناخته می‌شود، شایع‌ترین شکل آرتریت، دلیل اصلی ناتوانی حرکتی مزمن و شایع‌ترین علت جراحی‌های تعویض کامل مفصل (<span class="en-term">Total Joint Arthroplasty</span>) لگن و زانو است.
+            </p>
+            <ul>
+                <li><strong>اپیدمیولوژی:</strong> ارتباط بسیار قوی با افزایش سن دارد. شیوع آن در <strong>زنان بیشتر از مردان</strong> است، به‌ویژه در افراد <strong>بالای ۵۰ سال</strong>.</li>
+                <li><strong>عدم تطابق رادیولوژی و علائم:</strong> شدت ضایعات رادیولوژیک لزوماً پیش‌بینی‌کننده شدت درد ذهنی یا ناتوانی بیمار نیست (ممکن است درگرافی درگیری خفیف باشد اما بیمار درد شدیدی داشته باشد).</li>
+                <li><strong>مفاصل درگیر:</strong> اساساً مفاصل تحمل‌کننده وزن (<span class="en-term">Weight-bearing</span>) شامل <strong>زانو، لگن (<span class="en-term">Hip</span>) و ستون فقرات (گردنی و کمری)</strong> را درگیر می‌کند. همچنین در دست‌ها (به‌ویژه <span class="en-term">DIP, PIP</span> و اولین مفصل کارپومتاکارپال <span class="en-term">1st CMC</span>) و اولین مفصل متاتارسوفالانژیال پا (<span class="en-term">1st MTP</span>) دیده می‌شود. مفاصل <strong>شانه، آرنج و مچ دست</strong> معمولاً تمایلی به درگیری ندارند.</li>
+            </ul>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h4>الف) استئوآرتریت اولیه (Idiopathic / Primary OA)</h4>
+                    <p>فرم غالب بیماری که بدون عامل زمینه‌ساز مشخص رخ می‌دهد و بر اساس تعداد مفاصل درگیر تقسیم می‌شود:</p>
+                    <ul>
+                        <li><strong>موضعی (<span class="en-term">Localized</span>):</strong> درگیری محدود به یک یا دو ناحیه (مثلاً فقط زانو یا دست).</li>
+                        <li><strong>تعمیم‌یافته (<span class="en-term">Generalized</span>):</strong> درگیری سه یا تعداد بیشتری از گروه‌های مفصلی.</li>
+                        <li><strong>نوع اروزیو (<span class="en-term">Erosive OA</span>):</strong> معمولاً دست و پا را درگیر کرده و با تخریب استخوانی (اروزیون) و تکثیر استخوانی همراه است.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>ب) استئوآرتریت ثانویه (Secondary OA)</h4>
+                    <p>در اثر یک بیماری یا اختلال زمینه‌ای ایجاد می‌شود و می‌تواند در سنین پایین‌تر رخ دهد:</p>
+                    <ul>
+                        <li>اختلالات مادرزادی یا تکاملی مفصل و تروماهای قبلی.</li>
+                        <li>بیماری‌های التهابی، متابولیک و غدد درون‌ریز.</li>
+                        <li><strong>مثال بالینی (ویس):</strong> کودک مبتلا به <strong>تب مدیترانه‌ای فامیلیال (<span class="en-term">FMF</span>)</strong> به دلیل التهاب مزمن سیستمیک، ممکن است دچار OA زودرس شده و حتی در ۳۰ سالگی نیازمند تعویض مفصل شود.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section>
+            <h2>۲. پاتوفیزیولوژی و تغییرات ساختاری مفصل</h2>
+            <p>
+                برخلاف تصور قدیمی که OA را صرفاً ساییدگی مکانیکی می‌دانست، این بیماری دارای یک جزء <strong>التهابی خفیف تا متوسط</strong> در خود مفصل و استخوان زیرغضروفی است، اما عوارض سیستمیک و خارج‌مفصلی ندارد.
+            </p>
+            <ul>
+                <li><strong>تخریب غضروف و مینیسک:</strong> ریش‌ریش شدن و نازک شدن تدریجی غضروف مفصلی (<span class="en-term">Cartilage fibrillation</span>) و دژنراسیون مینیسک که منجر به <strong>باریک شدن فضای مفصلی (<span class="en-term">Joint space narrowing</span>)</strong> می‌شود (اما برخلاف RA، فضای مفصلی به طور کامل محو نمی‌شود و استخوان‌ها به هم جوش نمی‌خورند).</li>
+                <li><strong>تشکیل استئوفیت (<span class="en-term">Osteophytes / Bone spurs</span>):</strong> در مراحل اولیه، کندروسیت‌ها برای ترمیم آسیب و توزیع فشار وارده در سطح وسیع‌تر، زوائد استخوانی (خار استخوانی) می‌سازند که باعث پهن شدن ظاهر مفصل (مثلاً در انگشتان) می‌شود.</li>
+                <li><strong>تغییرات استخوان ساب‌کندرال و کپسول:</strong> ضخیم شدن استخوان زیرغضروفی (<span class="en-term">Subchondral sclerosis</span>)، ایجاد <strong>کیست‌های استخوانی (<span class="en-term">Bone cysts</span>)</strong> و ضایعات مغز استخوان، و ضخیم شدن خفیف کپسول مفصلی و هیپرتروفی خفیف سینوویوم.</li>
+                <li><strong>بدشکلی‌های محور زانو (<span class="en-term">Malalignment</span>):</strong>
+                    <ul>
+                        <li><strong>واروس (<span class="en-term">Varus</span> / پای پرانتزی):</strong> شایع‌تر در افراد سالمند و چاق مبتلا به OA زانو به عنوان مکانیسم جبرانی برای تحمل وزن.</li>
+                        <li><strong>والگوس (<span class="en-term">Valgus</span> / زانوی ضربدری):</strong> نزدیک شدن زانوها به خط وسط.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section>
+            <h2>۳. تظاهرات بالینی و یافته‌های تشخیصی</h2>
+            <ul>
+                <li><strong>درد مفصلی:</strong> درد عمقی و مبهم که با فعالیت بدنی تشدید و با استراحت تسکین می‌یابد (در مراحل پیشرفته، درد مداوم و حتی در زمان استراحت و خواب رخ می‌دهد).</li>
+                <li><strong>پدیده ژلینگ (<span class="en-term">Gelling Phenomenon</span>):</strong> سفتی و خشکی کوتاه‌مدت مفصل پس از دوره‌های بی‌حرکتی (مانند صبح‌ها پس از بیدار شدن یا نشستن طولانی). این خشکی <strong>کمتر از ۳۰ دقیقه</strong> طول می‌کشد و با حرکت کردن برطرف می‌شود.</li>
+                <li><strong>علائم معاینه:</strong> کاهش دامنه حرکتی (<span class="en-term">ROM</span>)، حساسیت به لمس (<span class="en-term">Tenderness</span>) در حرکت فعال یا فشار، تورم خفیف مفصلی و ناپایداری مفاصل تحمل‌کننده وزن.</li>
+                <li><strong>ارزیابی پاراکلینیک:</strong>
+                    <ul>
+                        <li><strong>رادیوگرافی:</strong> مشاهده باریک شدن نامتقارن فضای مفصلی، استئوفیت و اسکلروز ساب‌کندرال؛ همچنین برای رد کردن نکروز آواسکولار، بیماری پاژه، RA و نقرس.</li>
+                        <li><strong>سونوگرافی:</strong> تایید افیوژن مفصلی یا کیست بیکر (پوپلیتئال).</li>
+                        <li><strong>آزمایشگاه و مایع سینوویال:</strong> اسید اوریک سرم برای افتراق نقرس. در آسپیراسیون مایع سینوویال (در صورت شک به آرتریت سپتیک/التهابی)، مایع در OA <strong>شفاف</strong> است، فاقد کریستال بوده و تعداد <strong><span class="en-term">WBC &lt; 2,000 /µL</span></strong> است.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <!-- SECTION 4: COMPARISON TABLE OA vs RA -->
+        <section>
+            <h2>۴. جدول مقایسه جامع استئوآرتریت (OA) و آرتریت روماتوئید (RA)</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">ویژگی بالینی / پاتولوژیک</th>
+                            <th style="width: 40%;">استئوآرتریت (Osteoarthritis - OA)</th>
+                            <th style="width: 40%;">آرتریت روماتوئید (Rheumatoid Arthritis - RA)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ماهیت و اتیولوژی</strong></td>
+                            <td>دژنراتیو با التهاب موضعی خفیف تا متوسط؛ مرتبط با سن و فشار مکانیکی</td>
+                            <td>بیماری خودایمنی و التهابی سیستمیک شدید (سینویت مزمن و پانوس)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>سن شروع و شیوع</strong></td>
+                            <td>بسیار شایع‌تر؛ معمولاً بالای ۵۰ سال (شیوع بیشتر در زنان)</td>
+                            <td>کمتر از OA؛ معمولاً ۳۰ تا ۵۰ سال (شیوع بیشتر در زنان)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الگوی درگیری مفاصل</strong></td>
+                            <td>مفاصل تحمل‌کننده وزن (زانو، لگن، ستون فقرات) و دست (<span class="en-term">DIP, PIP, 1st CMC</span>)؛ بدون درگیری مچ دست، آرنج و شانه</td>
+                            <td>مفاصل کوچک دست و پا (<span class="en-term">MCP, PIP</span>، مچ دست)؛ معمولاً <span class="en-term">DIP</span> را درگیر نمی‌کند</td>
+                        </tr>
+                        <tr>
+                            <td><strong>تقارن درگیری</strong></td>
+                            <td>معمولاً نامتقارن یا یک‌طرفه (تقارن کمتر است)</td>
+                            <td>کلاسیک، قرینه و دوطرفه (<span class="en-term">Symmetric</span>)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>خشکی صبحگاهی</strong></td>
+                            <td>کوتاه‌مدت: <strong>کمتر از ۳۰ دقیقه</strong> (پدیده ژلینگ)</td>
+                            <td>طولانی‌مدت: <strong>بیشتر از ۱ ساعت</strong> (گاهی چندین ساعت)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>الگوی درد</strong></td>
+                            <td>تشدید با فعالیت و وزن‌گذاری؛ بهبود با استراحت (در مراحل پیشرفته درد استراحت)</td>
+                            <td>بدتر شدن پس از استراحت و بی‌حرکتی؛ بهبود نسبی با فعالیت ملایم</td>
+                        </tr>
+                        <tr>
+                            <td><strong>تغییرات رادیولوژیک و مفصلی</strong></td>
+                            <td>باریک شدن نامتقارن فضای مفصل (فضا کاملاً از بین نمی‌رود)، استئوفیت، اسکلروز و کیست ساب‌کندرال، ضخیم شدن خفیف کپسول</td>
+                            <td>استئوپنی اطراف مفصل، اروزیون حاشیه‌ای، <strong>محو کامل فضای بین‌استخوانی و چسبیدن استخوان‌ها (آنکیلوز)</strong>، ضخامت شدید کپسول</td>
+                        </tr>
+                        <tr>
+                            <td><strong>علائم سیستمیک و خارج‌مفصلی</strong></td>
+                            <td><strong>ندارد</strong> (محدود به مفصل و استخوان)</td>
+                            <td><strong>دارد</strong> (تب، خستگی، ندول روماتوئید، درگیری ریوی، چشمی و واسکولیت)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>مایع سینوویال و آزمایشات</strong></td>
+                            <td>مایع شفاف، <span class="en-term">WBC &lt; 2,000 /µL</span>؛ فاقد <span class="en-term">RF</span> و <span class="en-term">Anti-CCP</span></td>
+                            <td>مایع کدر و التهابی (<span class="en-term">WBC: 2,000–50,000 /µL</span>)؛ افزایش <span class="en-term">ESR/CRP</span>، مثبت شدن <span class="en-term">RF</span> و <span class="en-term">Anti-CCP</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>اساس دارودرمانی</strong></td>
+                            <td>کنترل علائم (غیرتعدیل‌کننده بیماری): <span class="en-term">NSAIDs</span> موضعی/خوراکی، دولوکستین، استامینوفن، تزریق کورتون</td>
+                            <td>تعدیل‌کننده سیر بیماری (<span class="en-term">DMARDs</span>) مانند متوترکسات و داروهای بیولوژیک</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 5: TREATMENT ALGORITHM -->
+        <section>
+            <h2>۵. استراتژی و الگوریتم گام‌به‌گام درمان استئوآرتریت</h2>
+
+            <h3>گام اول: درمان غیردارویی (سنگ بنای مدیریت بیماری)</h3>
+            <ul>
+                <li><strong>آموزش بیمار (<span class="en-term">Education</span>):</strong> مهم‌ترین اقدام اولیه برای اصلاح سبک زندگی و پرهیز از فشارهای سنگین به مفصل.</li>
+                <li><strong>کاهش وزن (<span class="en-term">Weight Loss</span>):</strong> حیاتی‌ترین مداخله در بیماران دارای اضافه‌وزن یا چاقی.
+                    <br><em>نکته بالینی (ویس):</em> به دلیل محدودیت حرکتی و ناتوانی این بیماران در انجام ورزش‌های هوازی سنگین، رژیم غذایی اهمیت مضاعف دارد. حتی اگر BMI بیمار به حد نصاب معمول نرسیده باشد، داروهای آگونیست گیرنده <span class="en-term">GLP-1</span> مانند <strong>سماگلوتاید (<span class="en-term">Semaglutide</span>)</strong> و <strong>تیرزپاتاید (<span class="en-term">Tirzepatide</span>)</strong> گزینه‌های بسیار مناسبی برای کاهش وزن و کاهش بار مفصلی هستند.
+                </li>
+                <li><strong>ورزش و فیزیوتراپی:</strong> تمرینات کم‌برخورد (<span class="en-term">Low-impact</span>) شامل هوازی ملایم، تقویت عضلات اطراف مفصل (به‌ویژه عضله چهارسر ران در OA زانو)، حرکات کششی و تعادلی مانند تای‌چی (<span class="en-term">Tai Chi</span>) و یوگا، گرما/سرما درمانی و مداخلات شناختی-رفتاری (<span class="en-term">CBT</span>).</li>
+            </ul>
+
+            <h3>گام دوم: الگوریتم فارماکوتراپی (در صورت عدم پاسخ به درمان غیردارویی)</h3>
+            <div class="algo-step">
+                <strong>۱. ارزیابی محل مفصل درگیر (سطحی یا عمقی؟):</strong>
+                <br>• اگر مفصل <strong>سطحی</strong> است (مانند زانو): شروع <strong><span class="en-term">Topical NSAID</span></strong> و ارزیابی پاسخ پس از <strong>۲ تا ۳ هفته</strong>.
+                <br>• <em>استثناء مهم (ویس):</em> مفاصل انگشتان دست با وجود سطحی بودن، کاندید مناسبی برای NSAID موضعی نیستند زیرا دارو در حین شست‌وشوی دست و فعالیت‌های روزمره پاک شده و کارایی لازم را ندارد. همچنین در مفاصل عمقی (لگن، شانه، ستون فقرات) نفوذ پوستی کافی نیست.
+            </div>
+            <div class="algo-step">
+                <strong>۲. بررسی علائم درد نوروپاتیک (گزگز، کرختی، بی‌حسی):</strong>
+                <br>• در صورت عدم پاسخ به درمان موضعی یا درگیری مفصل عمقی، علائم نوروپاتیک بررسی می‌شود. در صورت وجود علائم نوروپاتیک: تجویز <strong>دولوکستین (<span class="en-term">Duloxetine</span>)</strong> و ارزیابی پاسخ پس از <strong>۲ تا ۳ هفته</strong>.
+            </div>
+            <div class="algo-step">
+                <strong>۳. ارزیابی منع مصرف <span class="en-term">Oral NSAID</span> (ریسک‌های گوارشی، کلیوی و قلبی-عروقی):</strong>
+                <br>• <strong>اگر منع مصرف وجود ندارد:</strong> تجویز یک <strong><span class="en-term">Oral NSAID</span></strong> مناسب بر اساس پروفایل ریسک بیمار و ارزیابی پس از <strong>۲ تا ۳ هفته</strong>. در صورت عدم پاسخ، تغییر به یک <strong>NSAID دوم از خانواده شیمیایی متفاوت</strong> برای ۲ تا ۳ هفته دیگر.
+                <br>• <strong>اگر منع مصرف وجود دارد یا به دو NSAID پاسخ نداد:</strong> بررسی ترجیح بیمار برای درمان خوراکی یا تزریقی.
+            </div>
+            <div class="algo-step">
+                <strong>۴. مسیر جایگزین (عدم تحمل NSAID خوراکی):</strong>
+                <br>• <strong>اگر بیمار درمان غیرخوراکی/تزریقی ترجیح دهد:</strong> <strong>تزریق کورتیکواستروئید داخل مفصلی (<span class="en-term">IA Glucocorticoid</span>)</strong> و ارزیابی بعد از <strong>۴ تا ۶ هفته</strong> (در صورت شکست، ورود به مسیر خوراکی زیر).
+                <br>• <strong>اگر بیمار درمان خوراکی ترجیح دهد:</strong> شروع <strong>استامینوفن</strong> &larr; در صورت عدم پاسخ: <strong>ترامادول</strong> &larr; در صورت عدم پاسخ: <strong>سایر اپیوئیدها (مثل اکسی‌کدون)</strong> &larr; در صورت عدم پاسخ: <strong>تزریق کورتون داخل مفصلی</strong> (اگر قبلاً امتحان نشده) &larr; در نهایت: <strong>درمان‌های آزمایشی یا جراحی (آرتروپلاستی / جراحی ستون فقرات)</strong>.
+            </div>
+        </section>
+
+        <!-- SECTION 6: PHARMACOTHERAPY & DRUG COMPARISONS -->
+        <section>
+            <h2>۶. بررسی تخصصی داروها و جداول مقایسه‌ای فارماکوتراپی</h2>
+
+            <h3>۶.۱. داروهای ضدالتهاب غیراستروئیدی (NSAIDs) — خط اول درمان</h3>
+            <p>
+                به دلیل ماهیت التهابی OA، داروهای NSAID بر استامینوفن ارجحیت دارند. تسکین درد ظرف چند ساعت شروع می‌شود، اما برای قضاوت درباره <strong>اثر ضدالتهابی کامل باید ۲ تا ۳ هفته صبر کرد</strong>. در دوزهای هم‌ارز، اثربخشی تمام NSAIDهای خوراکی یکسان است و انتخاب بر اساس پروفایل عوارض صورت می‌گیرد.
+            </p>
+
+            <div class="callout callout-warn">
+                <span class="callout-title">هشدارهای بالینی و نکات طلایی NSAIDها (اسلاید و ویس):</span>
+                <ul>
+                    <li><strong>ممنوعیت مصرف هم‌زمان:</strong> هرگز <span class="en-term">Oral NSAID</span> و <span class="en-term">Topical NSAID</span> را هم‌زمان تجویز نکنید (افزایش سمیت سیستمیک بدون افزایش اثربخشی). در کنار NSAID خوراکی می‌توان از موضعی‌های غیرNSAID مثل <strong>کرم کپسایسین یا پماد رزماری</strong> استفاده کرد.</li>
+                    <li><strong>عوارض گوارشی (GI):</strong> ناشی از مهار <span class="en-term">COX-1</span>. خطر خونریزی گوارشی فوقانی (<span class="en-term">RR &gt; 5</span>) با <strong>ناپروکسن، ایندومتاسین، کتوپروفن، کتورولاک و پیروکسیکام</strong> بالاست؛ در حالی که <strong>ایبوپروفن، دیکلوفناک، سلکوکسیب و ملوکسیکام</strong> (به‌ویژه در دوز &le; 7.5 mg) ایمنی گوارشی بهتری دارند.</li>
+                    <li><strong>عوارض کلیوی:</strong> هرچه دارو پوتنت‌تر باشد (مثل ایندومتاسین و کتورولاک)، سمیت کلیوی بیشتر است. مصرف هم‌زمان با <span class="en-term">ACEI/ARB</span> و دیورتیک‌ها ریسک <strong>نارسایی حاد کلیه (<span class="en-term">AKI</span>)</strong> را به شدت افزایش می‌دهد.</li>
+                    <li><strong>بارداری:</strong> مصرف تمام NSAIDها از <strong>هفته ۳۰ بارداری به بعد اکیداً ممنوع</strong> است (خطر بسته شدن زودرس مجرای شریانی جنین / <span class="en-term">Ductus arteriosus</span>).</li>
+                </ul>
+            </div>
+
+            <h4>جدول انتخاب NSAID بر اساس ریسک گوارشی (GI) و قلبی-عروقی (CV)</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>وضعیت ریسک قلبی-عروقی (CV)</th>
+                            <th>ریسک گوارشی پایین (Low GI)<br><small>(بدون ریسک فاکتور)</small></th>
+                            <th>ریسک گوارشی متوسط (Moderate GI)<br><small>(۱ تا ۲ ریسک فاکتور)</small></th>
+                            <th>ریسک گوارشی بالا (High GI)<br><small>(سابقه زخم، مصرف کورتون یا ضدانعقاد)</small></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ریسک CV پایین (Low CV Risk)</strong></td>
+                            <td><span class="en-term">NSAID</span> به تنهایی</td>
+                            <td><span class="en-term">NSAID + PPI</span> (یا میزوپروستول) یا مهارکننده <span class="en-term">COX-2</span></td>
+                            <td>درمان جایگزین یا <strong>مهارکننده <span class="en-term">COX-2 + PPI</span></strong> (یا میزوپروستول)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ریسک CV بالا (High CV Risk)</strong><br><small>(نیازمند آسپرین دوز پایین)</small></td>
+                            <td><strong>ناپروکسن + <span class="en-term">PPI</span></strong> (یا میزوپروستول)</td>
+                            <td><strong>ناپروکسن + <span class="en-term">PPI</span></strong> (یا میزوپروستول)</td>
+                            <td><strong>توصیه به درمان‌های جایگزین (غیر از NSAID)</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h4>طبقه‌بندی گزینش‌پذیری COX و دوزاژ داروهای خوراکی استئوآرتریت</h4>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>گروه / مکانیسم</th>
+                            <th>نام دارو</th>
+                            <th>گزینش‌پذیری COX</th>
+                            <th>دوزاژ معمول و حداکثر دوز روزانه</th>
+                            <th>نکات کلیدی فارماکوتراپی</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Salicylates</strong></td>
+                            <td>آسپرین (<span class="en-term">Aspirin</span>)<br>سالسیلات (<span class="en-term">Salsalate</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-1</span></td>
+                            <td>آسپرین: 325–650 mg هر 4–6 ساعت (Max: 3600 mg/d)<br>سالسیلات: 500–1000 mg دو تا سه بار (Max: 3000 mg/d)</td>
+                            <td>عوارض گوارشی بالا؛ در OA کمتر به عنوان ضدالتهاب استفاده می‌شود.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="3"><strong>Acetic Acids</strong></td>
+                            <td>دیکلوفناک (<span class="en-term">Diclofenac</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-2</span> (&lt;5x)</td>
+                            <td>50 mg دو تا سه بار در روز یا 75 mg دو بار در روز (Max: 150 mg/d)</td>
+                            <td>ایمنی گوارشی نسبتاً خوب؛ ریسک قلبی-عروقی و کبدی دارد.</td>
+                        </tr>
+                        <tr>
+                            <td>ایندومتاسین (<span class="en-term">Indomethacin</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-1</span></td>
+                            <td>25 mg دو تا سه بار در روز یا 75 mg SR یک تا دو بار (Max: 200 mg/d)</td>
+                            <td>پوتنسی بسیار بالا؛ عوارض گوارشی، کلیوی و CNS شدید (سردرد).</td>
+                        </tr>
+                        <tr>
+                            <td>اتودولاک (<span class="en-term">Etodolac</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-2</span> (5–50x)</td>
+                            <td>300–600 mg دو بار در روز (Max: 1200 mg/d)</td>
+                            <td>تحمل گوارشی مناسب‌تر نسبت به مهارکننده‌های غیرانتخابی.</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"><strong>Propionic Acids</strong></td>
+                            <td>ایبوپروفن (<span class="en-term">Ibuprofen</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-1</span></td>
+                            <td>400–800 mg سه تا چهار بار در روز (Max: 3200 mg/d)</td>
+                            <td>ریسک خونریزی گوارشی کمتر (<span class="en-term">RR &lt; 5</span>)؛ تداخل با اثر ضدپلاکتی آسپرین.</td>
+                        </tr>
+                        <tr>
+                            <td>ناپروکسن (<span class="en-term">Naproxen</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-1</span></td>
+                            <td>250–500 mg دو بار در روز (Max: 1650 mg/d فرم سدیم)</td>
+                            <td><strong>ایمن‌ترین NSAID از نظر قلبی-عروقی</strong>؛ ریسک GI متوسط (همراه PPI/فاموتیدین).</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"><strong>Enolic Acids (Oxicams)</strong></td>
+                            <td>ملوکسیکام (<span class="en-term">Meloxicam</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-2</span> (5–50x)</td>
+                            <td>7.5–15 mg یک بار در روز (Max: 15 mg/d)</td>
+                            <td>در دوز <strong>&le; 7.5 mg</strong> انتخابی <span class="en-term">COX-2</span> است و ایمنی گوارشی بالایی دارد.</td>
+                        </tr>
+                        <tr>
+                            <td>پیروکسیکام (<span class="en-term">Piroxicam</span>)</td>
+                            <td>ترجیحی <span class="en-term">COX-2</span> (&lt;5x)</td>
+                            <td>20 mg یک بار در روز (Max: 20 mg/d)</td>
+                            <td>نیمه‌عمر طولانی؛ ریسک بالای خونریزی گوارشی در سالمندان.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Coxibs</strong></td>
+                            <td>سلکوکسیب (<span class="en-term">Celecoxib</span>)</td>
+                            <td>انتخابی <span class="en-term">COX-2</span> (5–50x)</td>
+                            <td>100 mg دو بار در روز یا 200 mg یک بار در روز (Max: 200 mg/d در OA)</td>
+                            <td>کمترین عوارض گوارشی؛ <strong>افزایش ریسک انفارکتوس میوکارد (MI)</strong>؛ احتیاط در آلرژی سولفونامیدی.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>۶.۲. سایر داروهای خوراکی و ضد دردهای سیستمیک</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>دارو / دسته</th>
+                            <th>دوزاژ و دوره ارزیابی</th>
+                            <th>جایگاه در درمان OA</th>
+                            <th>عوارض، تداخلات و هشدارهای حیاتی</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>استامینوفن</strong><br><span class="en-term">(Acetaminophen)</span></td>
+                            <td>325–1000 mg هر 4–8 ساعت<br><strong>Max: 4,000 mg/day</strong><br>(دوره آزمون: ۴ تا ۶ هفته)</td>
+                            <td>فاقد اثر ضدالتهابی است؛ فقط در بیماران دارای منع مصرف یا عدم تحمل NSAID استفاده می‌شود.</td>
+                            <td><strong>هپاتوتوکسیسیتی:</strong> شایع‌ترین علت نارسایی حاد کبدی در آمریکا. در مصرف‌کنندگان الکل حداکثر دوز <strong>۲ تا ۲.۵ گرم/روز</strong> (یا با تجویز پزشک ۳ گرم) است. بررسی تداخل با فرآورده‌های ترکیبی OTC.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>دولوکستین</strong><br><span class="en-term">(Duloxetine - SNRI)</span></td>
+                            <td>30–60 mg یک بار در روز<br><strong>Max: 60 mg/day</strong><br>(شروع اثر با تأخیر؛ ارزیابی ۲–۳ هفته)</td>
+                            <td>مؤثر در OA زانو و <strong>خط اول در بیماران دارای درد نوروپاتیک</strong> یا افسردگی هم‌زمان.</td>
+                            <td>تهوع، خشکی دهان، خواب‌آلودگی، یبوست، تعریق زیاد؛ نیاز به پایش دوره‌ای آنزیم‌های کبدی.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ترامادول</strong><br><span class="en-term">(Tramadol)</span></td>
+                            <td>50–100 mg هر 4–6 ساعت<br>Max: 400 mg/d (سالمندان: 300 mg)<br><span class="en-term">CrCl &lt; 30: Max 200 mg/d</span></td>
+                            <td>فقط پس از شکست یا منع مصرف NSAID، استامینوفن و دولوکستین (اثر دوگانه اپیوئیدی و SNRI).</td>
+                            <td><strong>نکات حیاتی:</strong> پیش‌دارو نیازمند <strong><span class="en-term">CYP2D6</span></strong> (عدم اثر در متابولیزورهای کند و سمیت در فوق‌سریع‌ها). خطر <strong>تشنج</strong> (حتی در دوز نرمال)، سندرم سروتونین، هیپوگلیسمی (به‌ویژه دیابت نوع ۱)، افزایش مرگ‌ومیر نسبت به NSAIDها و پتانسیل اعتیاد. ممنوع در زیر ۱۲ سال و پس از تانسیلکتومی.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>سایر اپیوئیدها</strong><br><span class="en-term">(Oxycodone, etc.)</span></td>
+                            <td>اکسی‌کدون: 5–15 mg هر 4–6 ساعت (شروع در بیماران بدون سابقه مصرف)</td>
+                            <td>به طور کلی برای درد مزمن OA توصیه نمی‌شوند (مگر کوتاه‌مدت پس از جراحی یا شکست تمام درمان‌ها).</td>
+                            <td>بر اساس مرور کاکرین، عوارض (دپرسیون تنفسی، یبوست، گیجی، تحمل و اعتیاد) بر منافع متوسط آن‌ها غلبه دارد.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>۶.۳. درمان‌های موضعی و تزریقات داخل مفصلی (<span class="en-term">Intra-Articular</span>)</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>فرآورده</th>
+                            <th>دوز و نحوه مصرف</th>
+                            <th>نکات کلیدی و شواهد بالینی</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>دیکلوفناک موضعی</strong><br><span class="en-term">(Gel 1% / Sol 1.5%, 2%)</span></td>
+                            <td>ژل ۱٪: اندام فوقانی 2g چهار بار در روز (Max 8g)؛ اندام تحتانی 4g چهار بار در روز (Max 16g)<br>محلول ۲٪: 40 mg (۲ پاف) دو بار در روز روی هر زانو</td>
+                            <td>اثر ضد درد معادل فرم خوراکی با جذب سیستمیک ناچیز. <strong>توصیه قوی در OA زانو</strong>؛ عدم کاربرد در لگن (عدم نفوذ) و کارایی محدود در دست (شسته شدن).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>کپسایسین موضعی</strong><br><span class="en-term">(Capsaicin Cream 0.025%, 0.075%)</span></td>
+                            <td>مالیدن روی مفصل درگیر هر ۶ تا ۸ ساعت</td>
+                            <td>تخلیه ماده P از پایانه‌های عصبی؛ قابل استفاده به عنوان مکمل در کنار NSAID خوراکی (برخلاف NSAID موضعی).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>کورتیکواستروئید داخل مفصلی</strong><br><span class="en-term">(Triamcinolone / Methylprednisolone)</span></td>
+                            <td><strong>تریامسینولون استوناید:</strong> 2.5–15 mg تا 20–40 mg (فرم ER زانو: 32 mg)<br><strong>متیل‌پردنیزولون استات:</strong> مفاصل کوچک 4–10، متوسط 10–40، بزرگ 20–80 mg</td>
+                            <td>آخرین اقدام محافظه‌کارانه پیش از جراحی (معمولاً همراه لیدوکائین ۱٪) با اثر ۴ تا ۸ هفته‌ای. فاصله تزریق نباید کمتر از <strong>هر ۳ ماه یک‌بار</strong> باشد.<br><strong>نکته ویس:</strong> ملح <strong>استات</strong> متیل‌پردنیزولون سوسپانسیون است (مخصوص داخل مفصلی/عضلانی و <strong>ممنوعیت تزریق وریدی</strong>)؛ ملح سوکسینات محلول و قابل تزریق وریدی است.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>اسید هیالورونیک داخل مفصلی</strong><br><span class="en-term">(Viscosupplementation)</span></td>
+                            <td>16–30 mg تزریق هفتگی در زانو به مدت ۳ تا ۵ هفته</td>
+                            <td>اثربخشی بحث‌برانگیز و شواهد همراه با سوگیری؛ در OA لگن توصیه نمی‌شود و در گایدلاین‌ها توصیه مشروط علیه آن وجود دارد.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>مکمل‌های غذایی</strong><br><span class="en-term">(Glucosamine / Chondroitin / Curcuma)</span></td>
+                            <td>گلوکوزامین سولفات: 1500 mg روزانه<br>کندرویتین: 400–800 mg تا سه بار در روز</td>
+                            <td>در OA زانو و لگن در کاهش درد <strong>بی‌تأثیر</strong> شناخته شده‌اند. گایدلاین ACR تنها در OA دست (به عنوان گزینه کم‌خطر) اجازه توجه به آن را می‌دهد. <strong>زردچوبه (<span class="en-term">Curcuma</span>)</strong> بهبود متوسطی در کاهش درد نشان داده است.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECTION 7: POST-ARTHROPLASTY -->
+        <section>
+            <h2>۷. مراقبت‌های دارویی پس از جراحی تعویض مفصل (<span class="en-term">Post-Arthroplasty</span>)</h2>
+            <div class="callout callout-voice">
+                <span class="callout-title">پروفیلاکسی ترومبوآمبولی وریدی (VTE) و کنترل درد پس از جراحی:</span>
+                <ul>
+                    <li><strong>پروفیلاکسی ضدانعقاد (حیاتی):</strong> جراحی تعویض مفصل (آرتروپلاستی) ریسک آمبولی را به شدت افزایش می‌دهد. در بیمارانی که ریسک خونریزی عمده ندارند، تجویز <strong>انوکساپارین (<span class="en-term">LMWH</span>)، ریواروکسابان، آپیکسابان، دابیگاتران یا وارفارین</strong> الزامی است:
+                        <ul>
+                            <li><strong>تعویض مفصل زانو (<span class="en-term">TKA</span>):</strong> حداقل به مدت <strong>۱۰ روز</strong> (و در برخی بیماران تا ۳۵ روز).</li>
+                            <li><strong>تعویض مفصل لگن (<span class="en-term">THA</span>):</strong> به مدت <strong>۳۵ روز</strong>.</li>
+                        </ul>
+                    </li>
+                    <li><strong>مدیریت درد پس از عمل:</strong> در طول دوره فیزیوتراپی و کاردرمانی فشرده بلافاصله پس از جراحی، مسکن‌های اپیوئیدی به صورت برنامه‌ریزی‌شده و پس از ترخیص به منزل به صورت <span class="en-term">PRN</span> (بر اساس نیاز، مثل ترکیبات اپیوئید-استامینوفن) برای کوتاه‌مدت تجویز می‌شوند و باید از مصرف طولانی‌مدت آن‌ها اجتناب کرد.</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+</body>
+</html>
